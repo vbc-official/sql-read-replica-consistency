@@ -1,0 +1,17 @@
+{
+  "name": "sql-read-replica-consistency",
+  "displayName": "Handling Read-Replica Lag and Read-Your-Own-Writes Consistency (Xử lý Độ trễ Read-Replica và Tính nhất quán Read-Your-Own-Writes)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-read-replica-consistency",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Handling Read-Replica Lag and Read-Your-Own-Writes Consistency | Xử lý Độ trễ Read-Replica và Tính nhất quán Read-Your-Own-Writes - Điều hướng truy vấn đọc sang replica an toàn đồng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-read-replica-consistency (Xử lý Độ trễ Read-Replica và Tính nhất quán Read-Your-Own-Writes) to my current task",
+    "Validate inputs and checklist for sql-read-replica-consistency"
+  ]
+}
